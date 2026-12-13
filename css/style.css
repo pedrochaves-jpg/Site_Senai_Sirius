@@ -1,0 +1,35 @@
+body {
+    background-color: black;
+    color: white;
+}
+h1 {
+    color: blue;
+}
+p {
+    color: whitesmoke;
+}
+a {
+    color: blue;
+}
+.destaque {
+    color: white;
+    background-color: blue;
+    padding: 15px;
+    border-radius: 10px;
+}
+ .promocao {
+    color: white;
+    background-color: blue;
+    padding: 15px;
+    border-radius: 10px;
+ }
+ .promocao2 {
+    color: white;
+    background-color: rgb(56, 56, 56);
+    padding: 15px;
+    border-radius: 10px;
+ }
+
+    .pagina-login {
+    /* estilos exclusivos do login */
+}
